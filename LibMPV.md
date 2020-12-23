@@ -1,3 +1,3 @@
-This page will caontains information on LibMPV instllation for various platform.
+This page will contains information on how to install LibMPV on various platforms.
 
 TO BE DONE
